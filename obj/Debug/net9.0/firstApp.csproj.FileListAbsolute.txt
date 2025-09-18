@@ -1,0 +1,14 @@
+D:\Software\Projects\firstApp\firstApp\bin\Debug\net9.0\firstApp.exe
+D:\Software\Projects\firstApp\firstApp\bin\Debug\net9.0\firstApp.deps.json
+D:\Software\Projects\firstApp\firstApp\bin\Debug\net9.0\firstApp.runtimeconfig.json
+D:\Software\Projects\firstApp\firstApp\bin\Debug\net9.0\firstApp.dll
+D:\Software\Projects\firstApp\firstApp\bin\Debug\net9.0\firstApp.pdb
+D:\Software\Projects\firstApp\firstApp\obj\Debug\net9.0\firstApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Software\Projects\firstApp\firstApp\obj\Debug\net9.0\firstApp.AssemblyInfoInputs.cache
+D:\Software\Projects\firstApp\firstApp\obj\Debug\net9.0\firstApp.AssemblyInfo.cs
+D:\Software\Projects\firstApp\firstApp\obj\Debug\net9.0\firstApp.csproj.CoreCompileInputs.cache
+D:\Software\Projects\firstApp\firstApp\obj\Debug\net9.0\firstApp.dll
+D:\Software\Projects\firstApp\firstApp\obj\Debug\net9.0\refint\firstApp.dll
+D:\Software\Projects\firstApp\firstApp\obj\Debug\net9.0\firstApp.pdb
+D:\Software\Projects\firstApp\firstApp\obj\Debug\net9.0\firstApp.genruntimeconfig.cache
+D:\Software\Projects\firstApp\firstApp\obj\Debug\net9.0\ref\firstApp.dll
