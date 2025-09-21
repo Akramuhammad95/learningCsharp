@@ -1,0 +1,15 @@
+D:\Software\.NET\learning-C-sharp\learningCsharp\Exceptions-in-C-shap\ExceptionExample\bin\Debug\net9.0\ExceptionExample.exe
+D:\Software\.NET\learning-C-sharp\learningCsharp\Exceptions-in-C-shap\ExceptionExample\bin\Debug\net9.0\ExceptionExample.deps.json
+D:\Software\.NET\learning-C-sharp\learningCsharp\Exceptions-in-C-shap\ExceptionExample\bin\Debug\net9.0\ExceptionExample.runtimeconfig.json
+D:\Software\.NET\learning-C-sharp\learningCsharp\Exceptions-in-C-shap\ExceptionExample\bin\Debug\net9.0\ExceptionExample.dll
+D:\Software\.NET\learning-C-sharp\learningCsharp\Exceptions-in-C-shap\ExceptionExample\bin\Debug\net9.0\ExceptionExample.pdb
+D:\Software\.NET\learning-C-sharp\learningCsharp\Exceptions-in-C-shap\ExceptionExample\obj\Debug\net9.0\ExceptionExample.GeneratedMSBuildEditorConfig.editorconfig
+D:\Software\.NET\learning-C-sharp\learningCsharp\Exceptions-in-C-shap\ExceptionExample\obj\Debug\net9.0\ExceptionExample.AssemblyInfoInputs.cache
+D:\Software\.NET\learning-C-sharp\learningCsharp\Exceptions-in-C-shap\ExceptionExample\obj\Debug\net9.0\ExceptionExample.AssemblyInfo.cs
+D:\Software\.NET\learning-C-sharp\learningCsharp\Exceptions-in-C-shap\ExceptionExample\obj\Debug\net9.0\ExceptionExample.csproj.CoreCompileInputs.cache
+D:\Software\.NET\learning-C-sharp\learningCsharp\Exceptions-in-C-shap\ExceptionExample\obj\Debug\net9.0\ExceptionExample.sourcelink.json
+D:\Software\.NET\learning-C-sharp\learningCsharp\Exceptions-in-C-shap\ExceptionExample\obj\Debug\net9.0\ExceptionExample.dll
+D:\Software\.NET\learning-C-sharp\learningCsharp\Exceptions-in-C-shap\ExceptionExample\obj\Debug\net9.0\refint\ExceptionExample.dll
+D:\Software\.NET\learning-C-sharp\learningCsharp\Exceptions-in-C-shap\ExceptionExample\obj\Debug\net9.0\ExceptionExample.pdb
+D:\Software\.NET\learning-C-sharp\learningCsharp\Exceptions-in-C-shap\ExceptionExample\obj\Debug\net9.0\ExceptionExample.genruntimeconfig.cache
+D:\Software\.NET\learning-C-sharp\learningCsharp\Exceptions-in-C-shap\ExceptionExample\obj\Debug\net9.0\ref\ExceptionExample.dll
